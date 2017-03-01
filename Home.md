@@ -1,21 +1,21 @@
 Maintainer: <*@cerner.com>
 
-== DC/OS - Clouddriver Concepts
+== DCOS - Clouddriver Concepts
 
 Clouddriver has a set of interfaces. The idea is to map DC/OS concepts onto this model to get maximum support when plugging into the rest of Spinnaker.
 The following table covers this. To consume the table, remember that DC/OS Stacks map 1-to-1 with Spinnaker server groups.
 
-.Clouddriver/DC/OS relationships
+.Clouddriver/DCOS relationships
 [cols="2,2a,5a"]
 |===
-| Spinnaker object | Details | DC/OS object
+| Spinnaker object | Details | DCOS object
 
 |`Account`
 |contains:
 
-* DC/OS account details (username, password, url, etc)
+* DCOS account details (username, password, url, etc)
 
-|DC/OS account
+|DCOS account
 
 |`Project`
 |contains:
@@ -32,7 +32,7 @@ The following table covers this. To consume the table, remember that DC/OS Stack
 
 |A logical grouping of tiers that together form an application. For example you could create an application
 with a Openstack cluster, an AWS cluster, and a GCE cluster. Each cluster is comprised of server groups.
-NOTE: There is nothing DC/OS specific about an application.
+NOTE: There is nothing DCOS specific about an application.
 
 |`Cluster`
 |contains:
@@ -42,7 +42,7 @@ NOTE: There is nothing DC/OS specific about an application.
 
 |A cluster is an aggregation of server groups grouped together by account. For example, you could create
 a cluster with a Redis server group, a JVM server group, and a Cassandra server group.
-NOTE: There is nothing DC/OS specific about a cluster.
+NOTE: There is nothing DCOS specific about a cluster.
 
 |`ServerGroup`
 |contains:
@@ -57,7 +57,7 @@ NOTE: There is nothing DC/OS specific about a cluster.
 |`LoadBalancer`
 |contains:
 
-* DC/OS load balancer pool definition
+* DCOS load balancer pool definition
 
 |Placeholder
 
@@ -76,6 +76,6 @@ when a server group is created.
 
 |The region in which the instances of this server group are known to exist.
 Similar to Kubernetes, region is treated as a namespace rather than actual
-region since the regional concept is not really a first-class concept in DC/OS.
+region since the regional concept is not really a first-class concept in DCOS.
 
 
