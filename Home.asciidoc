@@ -2,8 +2,8 @@ Maintainer: <*@cerner.com>
 
 == DCOS - Clouddriver Concepts
 
-Clouddriver has a set of interfaces. The idea is to map DC/OS concepts onto this model to get maximum support when plugging into the rest of Spinnaker.
-The following table covers this. To consume the table, remember that DC/OS Stacks map 1-to-1 with Spinnaker server groups.
+Clouddriver has a set of interfaces. The idea is to map DCOS concepts onto this model to get maximum support when plugging into the rest of Spinnaker.
+The following table covers this. To consume the table, remember that DCOS Stacks map 1-to-1 with Spinnaker server groups.
 
 .Clouddriver/DCOS relationships
 [cols="2,2a,5a"]
