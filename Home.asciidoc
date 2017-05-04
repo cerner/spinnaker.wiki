@@ -13,7 +13,7 @@ The following table covers this. To consume the table, remember that DCOS Stacks
 |`Account`
 |contains:
 
-* DCOS account details (username, password, url, etc)
+* A collection of credentials for each DC/OS 'region' this account will use.
 
 |DCOS account
 
@@ -74,8 +74,13 @@ when a server group is created.
 
 * Region name
 
-|The region in which the instances of this server group are known to exist.
-Similar to Kubernetes, region is treated as a namespace rather than actual
-region since the regional concept is not really a first-class concept in DCOS.
+|Region is specific to a single DC/OS cluster. Can be used by multiple accounts.
+
+|`Group`
+|contains:
+
+* Group path
+
+|An arbitrary path that is added to the expected marathon path, adds namespace-esque level of isolation as well.
 
 
